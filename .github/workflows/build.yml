@@ -1,0 +1,18 @@
+{
+  "block.note_block.basedrum": { "replace": true, "sounds": [] },
+  "block.note_block.bass": { "replace": true, "sounds": [] },
+  "block.note_block.bell": { "replace": true, "sounds": [] },
+  "block.note_block.chime": { "replace": true, "sounds": [] },
+  "block.note_block.flute": { "replace": true, "sounds": [] },
+  "block.note_block.guitar": { "replace": true, "sounds": [] },
+  "block.note_block.harp": { "replace": true, "sounds": [] },
+  "block.note_block.hat": { "replace": true, "sounds": [] },
+  "block.note_block.pling": { "replace": true, "sounds": [] },
+  "block.note_block.snare": { "replace": true, "sounds": [] },
+  "block.note_block.xylophone": { "replace": true, "sounds": [] },
+  "block.note_block.iron_xylophone": { "replace": true, "sounds": [] },
+  "block.note_block.cow_bell": { "replace": true, "sounds": [] },
+  "block.note_block.didgeridoo": { "replace": true, "sounds": [] },
+  "block.note_block.bit": { "replace": true, "sounds": [] },
+  "block.note_block.banjo": { "replace": true, "sounds": [] }
+}
